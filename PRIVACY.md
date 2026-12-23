@@ -1,6 +1,6 @@
 # Privacy Policy – Fragly for FACEIT
 
-_Last updated: December 20, 2026_
+_Last updated: December 22, 2026_
 
 Fragly for FACEIT ("Fragly") is a Chrome extension that shows player cards, team stats and map insights in FACEIT CS2 match rooms. This policy explains what data Fragly handles.
 
@@ -14,7 +14,7 @@ Fragly stores the following **only in your browser's local extension storage**:
 - Your Fragly settings (feature toggles, auto-accept delay, etc.).
 - Your own FACEIT player ID and nickname, detected from your signed-in session (see below) and kept for one hour.
 - Your OpenRouter API key, **only if you enter one** to use the optional AI analysis.
-- Cached statistics (for example season ELO, recent performance, KAST and crosshair codes) and temporary rate-limit cooldowns, to avoid repeating requests.
+- Cached statistics (for example season ELO, recent performance and crosshair codes) and temporary rate-limit cooldowns, to avoid repeating requests.
 
 You can delete all of this at any time by removing the extension or clearing its data in Chrome.
 
